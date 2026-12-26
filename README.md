@@ -1,9 +1,7 @@
 # ⚡ SYSWATCH
 
 \<h3 align="center">Monitor Your System. Understand Your Machine.\</h3>
-
 \<p align="center">   A real-time system monitoring dashboard built with Rust.   \<br/>   Lightweight, fast, and designed for developers. \</p>
-
 \<p align="center">   \<img src="[https://img.shields.io/badge/Rust-2021-orange?style=for-the-badge&logo=rust](https://img.shields.io/badge/Rust-2021-orange?style=for-the-badge\&logo=rust)" />   \<img src="[https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-blue?style=for-the-badge](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Interface-Terminal-green?style=for-the-badge](https://img.shields.io/badge/Interface-Terminal-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Version-1.0.0-purple?style=for-the-badge](https://img.shields.io/badge/Version-1.0.0-purple?style=for-the-badge)" /> \</p>
 
 ---
@@ -172,7 +170,7 @@ Contributions, suggestions, and improvements are welcome!
 
 **Iki Kahfi**
 
-GitHub: [@USERNAME](https://github.com/hunters0245)
+GitHub: (https://github.com/hunters0245)
 
 ## 📄 License
 
