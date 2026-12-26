@@ -1,0 +1,11 @@
+[package]
+name = "syswatch"
+version = "1.0.0"
+edition = "2021"
+authors = ["Iki Kahfi"]
+description = "Real-time system monitor built with Rust"
+
+[dependencies]
+sysinfo = "0.30.13"
+ratatui = "0.29.0"
+crossterm = "0.28.1"
